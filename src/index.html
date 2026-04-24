@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar Pemrograman Asik dengan Codepolitan</title>
+  <meta name="description" content="Ikuti kelas pemrograman interaktif dari praktisi industri di Codepolitan. Siap jadi programmer profesional!">
+  <link href="./output.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+</head>
+<body>
+  <header class="px-4 sm:px-6 py-4 bg-linear-to-r from-[#1FBBA6] to-[#0F8A7A]">
+    <div class="relative flex justify-between items-center text-white">
+      <h1 class="text-2xl">CODE<span class="font-bold">POLITAN</span></h1>
+      <nav role="navigation" class="max-md:hidden flex space-x-6 text-lg">
+        <a href="#keunggulan">Kenapa Kami</a>
+        <a href="#keunggulan">Keungguluan</a>
+        <a href="#cta">Gabung</a>
+      </nav>
+      <el-dropdown class="sm:hidden inline-block">
+        <button aria-label="Menu navigasi" class="inline-flex justify-center rounded-md bg-white/10 px-3 py-2 text-white hover:bg-white/20">
+          <svg viewBox="0 0 20 20" fill="currentColor" data-slot="icon" aria-hidden="true" class="size-5 text-white">
+            <path d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
+          </svg>
+        </button>
+
+        <el-menu anchor="bottom end" popover class="w-56 origin-top-right rounded-md bg-[#1FBBA6] outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+          <div class="py-1">
+            <a href="#" class="block px-4 py-2 text-sm text-white hover:bg-white/10 hover:text-white focus:bg-white/10 focus:text-white focus:outline-hidden">Kenapa Kami</a>
+            <a href="#" class="block px-4 py-2 text-sm text-white hover:bg-white/10 hover:text-white focus:bg-white/10 focus:text-white focus:outline-hidden">Keungguluan</a>
+            <a href="#" class="block px-4 py-2 text-sm text-white hover:bg-white/10 hover:text-white focus:bg-white/10 focus:text-white focus:outline-hidden">Gabung</a>
+          </div>
+        </el-menu>
+      </el-dropdown>
+    </div>
+  </header>
+
+  <section class="pt-20 sm:pt-40 pb-12 sm:pb-24 px-4 sm:px-6 text-center">
+    <div>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">Belajar Ngoding Lebih Asik Bareng <span class="text-[#1FBBA6]">CODEPOLITAN</span> </h2>
+      <p class="text-base sm:text-lg text-gray-600">Ikuti Kelas Pemrograman Dari Codepolitan, dan Langsung Dari Praktisi Industri, Siap Jadi Programmer?</p>
+    </div>
+    <div class="mt-12 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#" class="px-6 py-3 border-2 border-[#1FBBA6] bg-white rounded-lg hover:bg-[#1FBBA6] hover:text-white transition-all">Lihat Semua Kelas</a>
+      <a href="#" class="px-6 py-3 border-2 border-[#1FBBA6] bg-white rounded-lg hover:bg-[#1FBBA6] hover:text-white transition-all">Daftar Sekarang</a>
+    </div>
+  </section>
+
+  <!-- kenapa section -->
+  <section>
+    <div class="px-4 sm:px-6 py-12 sm:py-24 bg-gray-100 text-center">
+      <h3 class="text-2xl sm:text-3xl font-bold mb-8 sm:mb-12">Kenapa Pilih Codepolitan?</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow-md hover:bg-[#1FBBA6] hover:text-white hover:shadow-lg transition-all">
+          <h4 class="text-xl font-semibold mb-4 flex items-center">
+            Praktisi Industri
+          </h4>
+          <p class="text-gray-600">Belajar langsung dari praktisi yang berpengalaman di industri.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md hover:bg-[#1FBBA6] hover:text-white hover:shadow-lg transition-all">
+          <h4 class="text-xl font-semibold mb-4">Kurikulum Up-to-date</h4>
+          <p class="text-gray-600">Kurikulum yang selalu diperbarui sesuai dengan tren teknologi terbaru.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md hover:bg-[#1FBBA6] hover:text-white hover:shadow-lg transition-all">
+          <h4 class="text-xl font-semibold mb-4">Komunitas Supportive</h4>
+          <p class="text-gray-600">Bergabung dengan komunitas yang mendukung proses belajar kamu.</p>
+        </div>
+      </div>
+  </section>
+
+  <!-- keunggulan section -->
+  <section id="keunggulan" class="px-4 sm:px-6 py-12 sm:py-24 bg-gray-100 text-center">
+    <h3 class="text-2xl sm:text-3xl font-bold mb-8 sm:mb-12">Keunggulan Codepolitan</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-lg shadow-md hover:bg-[#1FBBA6] hover:text-white hover:shadow-lg transition-all">
+        <h4 class="text-xl font-semibold mb-4">Kelas Interaktif</h4>
+        <p class="text-gray-600">Belajar dengan metode interaktif yang membuat proses belajar lebih menyenangkan.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md hover:bg-[#1FBBA6] hover:text-white hover:shadow-lg transition-all">
+        <h4 class="text-xl font-semibold mb-4">Materi Praktis</h4>
+        <p class="text-gray-600">Materi yang disusun secara praktis dan langsung diterapkan dalam proyek nyata.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md hover:bg-[#1FBBA6] hover:text-white hover:shadow-lg transition-all">
+        <h4 class="text-xl font-semibold mb-4">Dukungan Komunitas</h4>
+        <p class="text-gray-600">Dukungan dari komunitas yang aktif dan saling membantu dalam proses belajar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- cta section -->
+  <section id="cta" class="px-4 sm:px-6 py-12 sm:py-24 bg-[#1FBBA6] text-center">
+    <h3 class="text-2xl sm:text-3xl font-bold mb-6 text-white">Siap Mulai Belajar?</h3>
+    <p class="text-base sm:text-lg text-white mb-8">Gabung sekarang dan mulai perjalanan karier kamu sebagai programmer!</p>
+    <a href="#" class="px-6 py-3 border-2 border-white bg-white rounded-lg hover:bg-[#1FBBA6] hover:text-white transition-all">Daftar Sekarang</a>
+  </section>
+
+  <!-- footer -->
+  <footer class="px-4 sm:px-6 py-6 bg-gray-800 text-white text-center">
+    <div class="flex justify-center space-x-4 mb-4">
+      <a href="#" class="hover:text-[#1FBBA6]">Facebook</a>
+      <a href="#" class="hover:text-[#1FBBA6]">Twitter</a>
+      <a href="#" class="hover:text-[#1FBBA6]">Instagram</a>
+    </div>
+    <p>&copy; 2024 Codepolitan. All rights reserved.</p>
+  </footer>
+</body>
+</html>
